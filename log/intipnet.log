@@ -1,0 +1,112 @@
+2026-03-12 21:34:45,621 - intipnet - INFO - Ini hanya masuk ke FILE log
+2026-03-12 21:34:45,622 - intipnet - ERROR - Ini masuk ke FILE dan muncul di TERMINAL
+2026-03-12 21:34:45,632 - intipnet - INFO - User started the application.
+2026-03-12 21:35:09,063 - intipnet - INFO - Ini hanya masuk ke FILE log
+2026-03-12 21:35:09,064 - intipnet - ERROR - Ini masuk ke FILE dan muncul di TERMINAL
+2026-03-12 21:35:09,072 - intipnet - INFO - User started the application.
+2026-03-12 21:35:12,037 - intipnet - INFO - User started the application.
+2026-03-12 21:35:13,852 - intipnet - INFO - User started the application.
+2026-03-12 21:57:46,193 - intipnet - INFO - Ini hanya masuk ke FILE log
+2026-03-12 21:57:46,193 - intipnet - ERROR - Ini masuk ke FILE dan muncul di TERMINAL
+2026-03-12 21:57:46,205 - intipnet - INFO - User started the application.
+2026-03-12 21:57:49,659 - intipnet - INFO - Starting nmap scan on None
+2026-03-12 21:57:51,647 - intipnet - INFO - User started the application.
+2026-03-12 22:00:07,145 - intipnet - INFO - Starting nmap scan on 
+2026-03-12 22:00:07,717 - intipnet - INFO - User started the application.
+2026-03-12 22:00:30,831 - intipnet - INFO - Starting nmap scan on dpr.go.id
+2026-03-12 22:00:41,869 - intipnet - INFO - Running quick scan on dpr.go.id
+2026-03-12 22:00:46,676 - intipnet - INFO - Quick Scan results for dpr.go.id:
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-03-12 22:00 +07
+Nmap scan report for dpr.go.id (23.40.63.162)
+Host is up (0.020s latency).
+Other addresses for dpr.go.id (not scanned): 23.40.63.168 2600:1417:6000::1727:ad9a 2600:1417:6000::1727:adc2
+rDNS record for 23.40.63.162: a23-40-63-162.deploy.static.akamaitechnologies.com
+Not shown: 997 filtered tcp ports (no-response)
+PORT    STATE SERVICE
+53/tcp  open  domain
+80/tcp  open  http
+443/tcp open  https
+
+Nmap done: 1 IP address (1 host up) scanned in 4.65 seconds
+2026-03-12 22:03:22,573 - intipnet - INFO - Intense Scan results for dpr.go.id:
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-03-12 22:02 +07
+Nmap scan report for dpr.go.id (23.40.63.162)
+Host is up (0.019s latency).
+Other addresses for dpr.go.id (not scanned): 23.40.63.168 2600:1417:6000::1727:ad9a 2600:1417:6000::1727:adc2
+rDNS record for 23.40.63.162: 162.63.40.23.in-addr.arpa
+Not shown: 997 filtered tcp ports (no-response)
+PORT    STATE SERVICE  VERSION
+53/tcp  open  domain   Unbound
+80/tcp  open  http     AkamaiGHost (Akamai's HTTP Acceleration/Mirror service)
+|_http-title: Access Denied
+443/tcp open  ssl/http AkamaiGHost (Akamai's HTTP Acceleration/Mirror service)
+| tls-nextprotoneg: 
+|   http/1.1
+|_  http/1.0
+| ssl-cert: Subject: commonName=*.dpr.go.id/organizationName=Gedung DPR/MPR RI/stateOrProvinceName=Daerah Khusus Ibukota Jakarta/countryName=ID
+| Subject Alternative Name: DNS:*.dpr.go.id, DNS:dpr.go.id
+| Not valid before: 2025-08-22T00:00:00
+|_Not valid after:  2026-08-21T23:59:59
+|_ssl-date: TLS randomness does not represent time
+| tls-alpn: 
+|   http/1.1
+|_  http/1.0
+|_http-title: Access Denied
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 30.87 seconds
+2026-03-12 22:10:28,802 - intipnet - INFO - User started the application.
+2026-03-12 22:14:06,108 - intipnet - INFO - Starting subfinder scan on None
+2026-03-12 22:14:06,109 - intipnet - INFO - Running subfinder scan on None
+2026-03-12 22:14:08,589 - intipnet - INFO - Ini hanya masuk ke FILE log
+2026-03-12 22:14:08,590 - intipnet - ERROR - Ini masuk ke FILE dan muncul di TERMINAL
+2026-03-12 22:14:08,602 - intipnet - INFO - User started the application.
+2026-03-12 22:14:13,964 - intipnet - INFO - Starting nmap scan on dpr.go.id
+2026-03-12 22:14:32,459 - intipnet - INFO - Running quick scan on dpr.go.id
+2026-03-12 22:14:37,901 - intipnet - INFO - Quick Scan results for dpr.go.id:
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-03-12 22:14 +07
+Nmap scan report for dpr.go.id (23.40.63.162)
+Host is up (0.021s latency).
+Other addresses for dpr.go.id (not scanned): 23.40.63.168 2600:1417:6000::1727:adc2 2600:1417:6000::1727:ad9a
+rDNS record for 23.40.63.162: 162.63.40.23.in-addr.arpa
+Not shown: 997 filtered tcp ports (no-response)
+PORT    STATE SERVICE
+53/tcp  open  domain
+80/tcp  open  http
+443/tcp open  https
+
+Nmap done: 1 IP address (1 host up) scanned in 5.36 seconds
+2026-03-12 22:17:07,674 - intipnet - INFO - Ini hanya masuk ke FILE log
+2026-03-12 22:17:07,675 - intipnet - ERROR - Ini masuk ke FILE dan muncul di TERMINAL
+2026-03-12 22:17:07,683 - intipnet - INFO - User started the application.
+2026-03-12 22:17:16,001 - intipnet - INFO - Starting nmap scan on dpr.go.id
+2026-03-12 22:17:17,997 - intipnet - INFO - Running quick scan on dpr.go.id
+2026-03-12 22:17:22,904 - intipnet - INFO - Quick Scan results for dpr.go.id:
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-03-12 22:17 +07
+Nmap scan report for dpr.go.id (23.40.63.162)
+Host is up (0.020s latency).
+Other addresses for dpr.go.id (not scanned): 23.40.63.168 2600:1417:6000::1727:adc2 2600:1417:6000::1727:ad9a
+rDNS record for 23.40.63.162: 162.63.40.23.in-addr.arpa
+Not shown: 997 filtered tcp ports (no-response)
+PORT    STATE SERVICE
+53/tcp  open  domain
+80/tcp  open  http
+443/tcp open  https
+
+Nmap done: 1 IP address (1 host up) scanned in 4.77 seconds
+2026-03-12 22:17:40,544 - intipnet - INFO - User started the application.
+2026-03-12 22:17:47,540 - intipnet - INFO - Starting nmap scan on dpr.go.id
+2026-03-12 22:17:52,212 - intipnet - INFO - Running quick scan on dpr.go.id
+2026-03-12 22:17:57,135 - intipnet - INFO - Quick Scan results for dpr.go.id:
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-03-12 22:17 +07
+Nmap scan report for dpr.go.id (23.40.63.162)
+Host is up (0.020s latency).
+Other addresses for dpr.go.id (not scanned): 23.40.63.168 2600:1417:6000::1727:ad9a 2600:1417:6000::1727:adc2
+rDNS record for 23.40.63.162: 162.63.40.23.in-addr.arpa
+Not shown: 997 filtered tcp ports (no-response)
+PORT    STATE SERVICE
+53/tcp  open  domain
+80/tcp  open  http
+443/tcp open  https
+
+Nmap done: 1 IP address (1 host up) scanned in 4.88 seconds

@@ -1,0 +1,12 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-03-12 22:17 +07
+Nmap scan report for dpr.go.id (23.40.63.162)
+Host is up (0.020s latency).
+Other addresses for dpr.go.id (not scanned): 23.40.63.168 2600:1417:6000::1727:adc2 2600:1417:6000::1727:ad9a
+rDNS record for 23.40.63.162: 162.63.40.23.in-addr.arpa
+Not shown: 997 filtered tcp ports (no-response)
+PORT    STATE SERVICE
+53/tcp  open  domain
+80/tcp  open  http
+443/tcp open  https
+
+Nmap done: 1 IP address (1 host up) scanned in 4.77 seconds
